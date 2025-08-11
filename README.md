@@ -47,12 +47,6 @@ The Coffee Shop Sales Analysis Dashboard is a Power BI project that visualizes s
       )
       ```
 
-## Prerequisites
-To use this Power BI dashboard, you need the following:
-- **Power BI Desktop**: Download and install the latest version from [Microsoft's official website](https://powerbi.microsoft.com/en-us/downloads/).
-- **Dataset**: A CSV or Excel file containing coffee shop sales data with columns similar to those described in the [Dataset](#dataset) section.
-- **Basic Power BI Knowledge**: Familiarity with Power BI Desktop, including data import, DAX calculations, and dashboard creation.
-
 ## Installation
 1. **Clone the Repository**:
    ```bash
